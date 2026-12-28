@@ -1,4 +1,4 @@
 .env
 secrets.conf
 *.bkp
-.env
+*.env*
